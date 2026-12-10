@@ -1,0 +1,49 @@
+#root {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.editor-title {
+    margin-bottom: 16px;
+}
+
+.editor {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.editor-text {
+    width: 100%;
+    min-height: 160px;
+    padding: 8px;
+    font: inherit;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+.editor button {
+    align-self: flex-start;
+    padding: 6px 12px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.preview {
+    margin: 8px 0 4px;
+    color: #666;
+    font-size: 14px;
+}
+
+.preview-text {
+    margin: 0;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+}
