@@ -5,12 +5,21 @@ import {useEffect, useState} from "react";
 const KEY_MESSAGE_DRAFT = "message-draft"
 
 function loadMessageDraft(): string {
+    try {
     const messageDraft: string | null = localStorage.getItem(KEY_MESSAGE_DRAFT)
     return messageDraft ?? ""
+    } catch (error) {
+        console.error("Error loading message draft:", error)
+        return ""
+    }
 }
 
 function saveMessageDraft(message: string): void {
+    try {
     localStorage.setItem(KEY_MESSAGE_DRAFT, message)
+    } catch (error) {
+        console.error("Error saving message draft:", error)
+    }
 }
 
 function App() {
